@@ -1,0 +1,2 @@
+import{n as e,t}from"./peerTypeSection-DXZRFZub.js";var n=e(e=>{let n=t(`video`,`AutoDownloadVideosTitle`,e.listenerSetter);e.scrollable.append(n.container)});export{n as default};
+//# sourceMappingURL=video-CtCt21q4.js.map

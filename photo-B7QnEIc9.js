@@ -1,0 +1,2 @@
+import{n as e,t}from"./peerTypeSection-xngbRPW-.js";var n=e(e=>{let n=t(`photo`,`AutoDownloadPhotosTitle`,e.listenerSetter);e.scrollable.append(n.container)});export{n as default};
+//# sourceMappingURL=photo-B7QnEIc9.js.map

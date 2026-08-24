@@ -1,2 +1,0 @@
-import{t as e}from"./privacyTab-CHw0eRW7.js";import{t}from"./privacySection-DNTy3Ub4.js";var n=`PrivacySettingsController.GroupDescription`,r=e(`privacy-add-to-groups`,e=>{new t({tab:e,title:`WhoCanAddMe`,inputKey:`inputPrivacyKeyChatInvite`,captions:[n,n,n],exceptionTexts:[`PrivacySettingsController.NeverAllow`,`PrivacySettingsController.AlwaysAllow`],appendTo:e.scrollable,managers:e.managers})});export{r as default};
-//# sourceMappingURL=addToGroups-jrPlJxN2.js.map

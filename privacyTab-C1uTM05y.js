@@ -1,2 +1,0 @@
-import{j as e}from"./solid-WnanT5kq.js";import{oi as t}from"./appDialogsManager-BC93tbAE.js";var n=(n,r)=>()=>{let[i]=t();return e(()=>{i.container.classList.add(`privacy-tab`,n),r(i)}),null};export{n as t};
-//# sourceMappingURL=privacyTab-C1uTM05y.js.map

@@ -1,0 +1,1 @@
+import{sn as e}from"./appDialogsManager-Dweh-cR1.js";export{e as editAndSetOwnAvatar};
